@@ -1,49 +1,63 @@
 {
- "format": 1,
- "name": "Sensus Apps",
- "apps": [
-  {
-   "id": "0x5A0D1002",
-   "name": "Sensus Music",
-   "version": "107",
-   "versionCode": 107,
-   "author": "Shawn",
-   "summary": "v107 minimal diagnostic (IVIExtension handshake + SpaMain shell, no service/network) - first-frame test",
-   "size": 65916,
-   "sha256": "b31af24314c0d7c63fc368ab28f4dcdc317109d7bb817afac75fd171702bfd6c",
-   "url": "packages/0x5A0D1002-107.zip",
-   "ihu": [
-    "3.2"
-   ]
-  },
-  {
-   "id": "0x000000D1",
-   "name": "OpenIHU Diagnostics",
-   "version": "0.1.2-beta",
-   "versionCode": 102,
-   "author": "aaayd",
-   "summary": "Vehicle diagnostics data viewer (from official beta repo)",
-   "size": 535795,
-   "sha256": "4438840ad60e49899ec753e10a55da0390668f54de57bfcfac39fd25e5a418b5",
-   "url": "packages/0x000000D1-0.1.2-beta.zip",
-   "ihu": [
-    "3.0",
-    "3.2"
-   ]
-  },
-  {
-   "id": "0x43AACDF7",
-   "name": "Open Sensus Tools",
-   "version": "306",
-   "versionCode": 306,
-   "author": "Open Sensus (repacked)",
-   "summary": "File manager + LAN debug + hardware info (from AV304, no public network)",
-   "size": 162619,
-   "sha256": "7b823f96317ca63cc5c6b731422f1ac1934aec9a51addf882dfa8a7e74e37a35",
-   "url": "packages/0x43AACDF7-306.zip",
-   "ihu": [
-    "3.2"
-   ]
-  }
- ]
+  "format": 1,
+  "name": "Sensus Apps",
+  "apps": [
+    {
+      "id": "0x5A0D1002",
+      "name": "Sensus Music",
+      "version": "107",
+      "versionCode": 107,
+      "author": "Shawn",
+      "summary": "v107 minimal diagnostic (IVIExtension handshake + SpaMain shell, no service/network) - first-frame test",
+      "size": 65916,
+      "sha256": "b31af24314c0d7c63fc368ab28f4dcdc317109d7bb817afac75fd171702bfd6c",
+      "url": "packages/0x5A0D1002-107.zip",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "0x000000D1",
+      "name": "OpenIHU Diagnostics",
+      "version": "0.1.2-beta",
+      "versionCode": 102,
+      "author": "aaayd",
+      "summary": "Vehicle diagnostics data viewer (from official beta repo)",
+      "size": 535795,
+      "sha256": "4438840ad60e49899ec753e10a55da0390668f54de57bfcfac39fd25e5a418b5",
+      "url": "packages/0x000000D1-0.1.2-beta.zip",
+      "ihu": [
+        "3.0",
+        "3.2"
+      ]
+    },
+    {
+      "id": "0x43AACDF7",
+      "name": "Open Sensus Tools",
+      "version": "306",
+      "versionCode": 306,
+      "author": "Open Sensus (repacked)",
+      "summary": "File manager + LAN debug + hardware info (from AV304, no public network)",
+      "size": 162619,
+      "sha256": "7b823f96317ca63cc5c6b731422f1ac1934aec9a51addf882dfa8a7e74e37a35",
+      "url": "packages/0x43AACDF7-306.zip",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "0x000000E5",
+      "name": "Android Auto+ 中文版",
+      "version": "505",
+      "versionCode": 505,
+      "summary": "全屏 Android Auto（中文版，基于上游 1.2.0，带仪表盘歌曲/转弯）。Muse 2026-12-27 审计干净版存档。",
+      "author": "Open Sensus / aaayd",
+      "url": "packages/0x000000E5-505.zip",
+      "size": 391104,
+      "sha256": "882b6022a8de6aa79274fc878ef01f0d0808e63bd38f4fdce9080167f38981d2",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
 }
