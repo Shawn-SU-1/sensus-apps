@@ -15,6 +15,21 @@
    "ihu": [
     "3.2"
    ]
+  },
+  {
+   "id": "0x000000D1",
+   "name": "OpenIHU Diagnostics",
+   "version": "0.1.2-beta",
+   "versionCode": 102,
+   "author": "aaayd",
+   "summary": "Vehicle diagnostics data viewer (from official beta repo)",
+   "size": 535795,
+   "sha256": "4438840ad60e49899ec753e10a55da0390668f54de57bfcfac39fd25e5a418b5",
+   "url": "packages/0x000000D1-0.1.2-beta.zip",
+   "ihu": [
+    "3.0",
+    "3.2"
+   ]
   }
  ]
 }
