@@ -44,20 +44,6 @@
       "ihu": [
         "3.2"
       ]
-    },
-    {
-      "id": "0x000000E5",
-      "name": "Android Auto+ 中文版",
-      "version": "505",
-      "versionCode": 505,
-      "summary": "全屏 Android Auto（中文版，基于上游 1.2.0，带仪表盘歌曲/转弯）。Muse 2026-12-27 审计干净版存档。",
-      "author": "Open Sensus / aaayd",
-      "url": "packages/0x000000E5-505.zip",
-      "size": 391104,
-      "sha256": "882b6022a8de6aa79274fc878ef01f0d0808e63bd38f4fdce9080167f38981d2",
-      "ihu": [
-        "3.2"
-      ]
     }
   ]
 }
