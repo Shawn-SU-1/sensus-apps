@@ -5,13 +5,13 @@
   {
    "id": "0x5A0D1002",
    "name": "Sensus Music",
-   "version": "104",
-   "versionCode": 104,
+   "version": "106",
+   "versionCode": 106,
    "author": "Shawn",
    "summary": "Multi-platform music player for Sensus (NetEase/Kuwo/Kugou/Migu)",
-   "size": 650373,
-   "sha256": "01a5a2f929e46ebf7c264ef25c1aafea198e3181b3cf024cd7fed7dcb66532fd",
-   "url": "packages/0x5A0D1002-104.zip",
+   "size": 655747,
+   "sha256": "b139e4556e416a68d6b896d5a13eb8724b7aaf5857a46232d9387fe6f8586f8e",
+   "url": "packages/0x5A0D1002-106.zip",
    "ihu": [
     "3.2"
    ]
