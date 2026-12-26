@@ -30,6 +30,20 @@
     "3.0",
     "3.2"
    ]
+  },
+  {
+   "id": "0x43AACDF7",
+   "name": "Open Sensus Tools",
+   "version": "306",
+   "versionCode": 306,
+   "author": "Open Sensus (repacked)",
+   "summary": "File manager + LAN debug + hardware info (from AV304, no public network)",
+   "size": 162619,
+   "sha256": "7b823f96317ca63cc5c6b731422f1ac1934aec9a51addf882dfa8a7e74e37a35",
+   "url": "packages/0x43AACDF7-306.zip",
+   "ihu": [
+    "3.2"
+   ]
   }
  ]
 }
