@@ -119,14 +119,14 @@
     },
     {
       "id": "0x000000B9",
-      "name": "carplayPLUS",
-      "version": "7",
-      "versionCode": 7,
-      "author": "Open Sensus (repost) / Lystic317 + nis057489 (upstream)",
-      "summary": "转载自国内 Open Sensus 商店 carplayPLUS v7：中文全屏 CarPlay，刷新率 24/30/50/60，半屏与手势；闭源重编译，未实车验证，安装风险自担",
-      "size": 89500,
-      "sha256": "a0faa003574a0d6a27ae4101ffbc56dd88fe9859e37761ef2689b78d7a5921b6",
-      "url": "packages/0x000000B9-7.zip",
+      "name": "Lysview",
+      "version": "0.1.0-beta",
+      "versionCode": 1,
+      "author": "Lystic317",
+      "summary": "CarPlay full view for IHU 3.2 (upstream original)",
+      "size": 258731,
+      "sha256": "87fc1a0f8285859b05e30d2f6d35a2ebcf93c240dcfa946939c8f2cf4dfc0f3e",
+      "url": "packages/0x000000B9-1.zip",
       "ihu": [
         "3.2"
       ]
