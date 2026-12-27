@@ -88,6 +88,20 @@
         "3.1",
         "3.2"
       ]
+    },
+    {
+      "id": "0x5A0D1004",
+      "name": "Supernova 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / Supernova contributors (upstream)",
+      "summary": "Supernova 0.6.0 界面汉化版 by Shawn，Noto Sans SC 常用字子集，只改中文界面",
+      "size": 6797298,
+      "sha256": "7f353861cd4143dea18553302f93ae704eb0a8827c11d8e12580c354216c9816",
+      "url": "packages/0x5A0D1004-1.zip",
+      "ihu": [
+        "3.2"
+      ]
     }
   ]
 }
