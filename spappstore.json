@@ -102,6 +102,34 @@
       "ihu": [
         "3.2"
       ]
+    },
+    {
+      "id": "0x5A0D1005",
+      "name": "Lysview 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / Lystic317 (upstream)",
+      "summary": "Lysview 0.1.0-beta 界面汉化版 by Shawn，全屏 CarPlay，只改中文界面",
+      "size": 259418,
+      "sha256": "0df8fa304882b6fb243922ed4f56f7fdb95cf35a81fbb8ee1ce29c28521c1a60",
+      "url": "packages/0x5A0D1005-1.zip",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "0x000000B9",
+      "name": "Lysview",
+      "version": "0.1.0-beta",
+      "versionCode": 1,
+      "author": "Lystic317",
+      "summary": "CarPlay full view for IHU 3.2 (upstream original)",
+      "size": 258731,
+      "sha256": "87fc1a0f8285859b05e30d2f6d35a2ebcf93c240dcfa946939c8f2cf4dfc0f3e",
+      "url": "packages/0x000000B9-1.zip",
+      "ihu": [
+        "3.2"
+      ]
     }
   ]
 }
