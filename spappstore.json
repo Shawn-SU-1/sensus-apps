@@ -59,6 +59,20 @@
    "ihu": [
     "3.2"
    ]
+  },
+  {
+   "id": "0x000000B9",
+   "name": "carplayPLUS",
+   "version": "7",
+   "versionCode": 7,
+   "author": "Open Sensus (repost)",
+   "summary": "carplayPLUS v7 回滚版：转载自国内 Open Sensus 商店，已审计、已实车全屏验证；与货架新版同 PackageID，降级安装前先卸载新版",
+   "size": 89500,
+   "sha256": "a0faa003574a0d6a27ae4101ffbc56dd88fe9859e37761ef2689b78d7a5921b6",
+   "url": "packages/0x000000B9-7.zip",
+   "ihu": [
+    "3.2"
+   ]
   }
  ]
 }
