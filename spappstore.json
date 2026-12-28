@@ -19,13 +19,13 @@
   {
    "id": "0x5A0D1003",
    "name": "Android Auto+ 中文版 Shawn",
-   "version": "002",
-   "versionCode": 2,
+   "version": "003",
+   "versionCode": 3,
    "author": "Shawn (localization) / aaayd (upstream)",
-   "summary": "Android Auto+ 3.1.0 汉化版 by Shawn，默认竖屏模式（修高德路口图拉伸），设置页可切换",
-   "size": 775285,
-   "sha256": "b21e0a6213f9a437f8c7cb64fe4ddd5751d8185e9f626656a776318a3ab12f73",
-   "url": "packages/0x5A0D1003-2.zip",
+   "summary": "Android Auto+ 3.6.0 汉化版 by Shawn，只译QML界面，exe原样；首次使用需在设置里选竖屏分辨率、关仪表地图",
+   "size": 1869643,
+   "sha256": "f122ddd0776d1554afcb83af4691baa2736e4f9885e6f90af17fd4f4811175f4",
+   "url": "packages/0x5A0D1003-3.zip",
    "ihu": [
     "3.2"
    ]
