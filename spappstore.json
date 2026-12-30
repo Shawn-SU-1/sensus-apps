@@ -19,16 +19,16 @@
   {
    "id": "0x5A0D1003",
    "name": "Android Auto+ 中文版 Shawn",
-   "version": "003",
-   "versionCode": 3,
+   "version": "004",
+   "versionCode": 4,
    "author": "Shawn (localization) / aaayd (upstream)",
-   "summary": "Android Auto+ 3.6.0 汉化版 by Shawn，只译QML界面，exe原样；首次使用需在设置里选竖屏分辨率、关仪表地图",
-   "size": 1869643,
-   "sha256": "f122ddd0776d1554afcb83af4691baa2736e4f9885e6f90af17fd4f4811175f4",
-   "url": "packages/0x5A0D1003-3.zip",
+   "summary": "Android Auto+ 3.8.3 beta 汉化版 by Shawn，只译QML界面，exe原样；beta非正式版，正式版仍为3.6.0；首次使用需在设置里选竖屏分辨率、关仪表地图、关原厂AA自动启动；exe内提示仍为英文",
+   "url": "packages/0x5A0D1003-4.zip",
    "ihu": [
     "3.2"
-   ]
+   ],
+   "size": 1971573,
+   "sha256": "c4ea9367108dfdefcf3d02ac4c7b9977ba8bcba9096d20333dd5ecd71b37f83a"
   },
   {
    "id": "0x5A0D1004",
@@ -47,16 +47,16 @@
   {
    "id": "0x5A0D1005",
    "name": "Lysview 中文版 Shawn",
-   "version": "001",
-   "versionCode": 1,
-   "author": "Shawn (localization) / Lystic317 (upstream)",
-   "summary": "Lysview 0.1.0-beta 界面汉化版 by Shawn，全屏 CarPlay，只改中文界面",
-   "size": 259418,
-   "sha256": "0df8fa304882b6fb243922ed4f56f7fdb95cf35a81fbb8ee1ce29c28521c1a60",
-   "url": "packages/0x5A0D1005-1.zip",
+   "version": "002",
+   "versionCode": 2,
+   "author": "Shawn (localization) / Zephyre195 (upstream)",
+   "summary": "Lysview 2.1.0 汉化版 by Shawn，只译QML界面，exe原样；全屏CarPlay+AA+仪表盘；上游2.1.0仅模拟器验证未实车；油价数据为英国、新闻/浏览器入口国内不可用，天气需车机联网；与CarPlay Full/Lysview CarPlay只能装一个；exe内提示仍为英文",
+   "url": "packages/0x5A0D1005-2.zip",
    "ihu": [
     "3.2"
-   ]
+   ],
+   "size": 2138963,
+   "sha256": "1f6369017aabcbff3a6cb9a5d5a17dede59dd5e2316c412794b3a070a1aa337d"
   },
   {
    "id": "0x5A0D1006",
@@ -141,6 +141,48 @@
    "ihu": [
     "3.2"
    ]
+  },
+  {
+   "id": "0x5A0D1012",
+   "name": "Lysview CarPlay 中文版 Shawn",
+   "version": "001",
+   "versionCode": 1,
+   "author": "Shawn (localization) / Zephyre195 (upstream)",
+   "summary": "Lysview CarPlay 1.0.0 汉化版 by Shawn，只译QML界面，exe原样；极简全屏CarPlay，打开自动进入，无设置无仪表盘；上游未实车验证；与Lysview/CarPlay Full只能装一个，卸载后需重启车机；exe内提示仍为英文",
+   "url": "packages/0x5A0D1012-1.zip",
+   "ihu": [
+    "3.2"
+   ],
+   "size": 437547,
+   "sha256": "ed7a87f6914025d682a3f9f68702521d6549616b2bb8aed58622675377837031"
+  },
+  {
+   "id": "0x5A0D1015",
+   "name": "Doom 中文版 Shawn",
+   "version": "001",
+   "versionCode": 1,
+   "author": "Shawn (localization) / aaayd (upstream)",
+   "summary": "Doom 0.1.3 汉化版 by Shawn，只译外壳按键，exe与WAD原样；纯离线，驻车娱乐；游戏内仍为英文",
+   "url": "packages/0x5A0D1015-1.zip",
+   "ihu": [
+    "3.2"
+   ],
+   "size": 2069202,
+   "sha256": "81f278b012509537cf0c6e154deb6129ed39b1d09c10dcd4dfa4803e22685fba"
+  },
+  {
+   "id": "0x5A0D1017",
+   "name": "Stopwatch 中文版 Shawn",
+   "version": "001",
+   "versionCode": 1,
+   "author": "Shawn (localization) / AYastrebov (upstream)",
+   "summary": "Stopwatch 0.1.8-beta 汉化版 by Shawn，只译QML界面，exe原样；秒表带计圈，关磁贴继续计时；beta未上车实测；exe内提示仍为英文",
+   "url": "packages/0x5A0D1017-1.zip",
+   "ihu": [
+    "3.2"
+   ],
+   "size": 79785,
+   "sha256": "03b5e8e6a45599b7e45aa41b0c21167b6c0d43477ece7a2877d42d56382bcf01"
   }
  ]
 }
