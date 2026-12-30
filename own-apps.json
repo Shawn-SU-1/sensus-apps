@@ -54,5 +54,19 @@
   "ihu": [
    "3.2"
   ]
+ },
+ {
+  "id": "0x5A0D1006",
+  "name": "CarPlay Full 中文版 Shawn",
+  "version": "001",
+  "versionCode": 1,
+  "author": "Shawn (localization) / nis057489 (upstream)",
+  "summary": "基于 CarPlay Full 0.6.11 汉化，只译 QML 界面，CarPlayFull.exe 原样未改；8寸仪表 DIM 地图保持关闭；与 Lysview/carplayPLUS 不能同时运行，试装前请先退出，必要时卸载 v19 并重启屏幕",
+  "size": 538654,
+  "sha256": "990d1e7ee492356c69f7d12547937da9ff79693608a8a201fb53a1a05cbd4b04",
+  "url": "packages/0x5A0D1006-1.zip",
+  "ihu": [
+   "3.2"
+  ]
  }
 ]
