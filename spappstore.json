@@ -1,188 +1,261 @@
 {
- "format": 1,
- "name": "Sensus Apps",
- "apps": [
-  {
-   "id": "0x5A0D1002",
-   "name": "Sensus Music",
-   "version": "107",
-   "versionCode": 107,
-   "author": "Shawn",
-   "summary": "v107 minimal diagnostic (IVIExtension handshake + SpaMain shell, no service/network) - first-frame test",
-   "size": 65916,
-   "sha256": "b31af24314c0d7c63fc368ab28f4dcdc317109d7bb817afac75fd171702bfd6c",
-   "url": "packages/0x5A0D1002-107.zip",
-   "ihu": [
-    "3.2"
-   ]
-  },
-  {
-   "id": "0x5A0D1003",
-   "name": "Android Auto+ 中文版 Shawn",
-   "version": "004",
-   "versionCode": 4,
-   "author": "Shawn (localization) / aaayd (upstream)",
-   "summary": "Android Auto+ 3.8.3 beta 汉化版 by Shawn，只译QML界面，exe原样；beta非正式版，正式版仍为3.6.0；首次使用需在设置里选竖屏分辨率、关仪表地图、关原厂AA自动启动；exe内提示仍为英文",
-   "url": "packages/0x5A0D1003-4.zip",
-   "ihu": [
-    "3.2"
-   ],
-   "size": 1971573,
-   "sha256": "c4ea9367108dfdefcf3d02ac4c7b9977ba8bcba9096d20333dd5ecd71b37f83a"
-  },
-  {
-   "id": "0x5A0D1004",
-   "name": "Supernova 中文版 Shawn",
-   "version": "001",
-   "versionCode": 1,
-   "author": "Shawn (localization) / Supernova contributors (upstream)",
-   "summary": "Supernova 0.6.0 界面汉化版 by Shawn，Noto Sans SC 常用字子集，只改中文界面",
-   "size": 6797298,
-   "sha256": "7f353861cd4143dea18553302f93ae704eb0a8827c11d8e12580c354216c9816",
-   "url": "packages/0x5A0D1004-1.zip",
-   "ihu": [
-    "3.2"
-   ]
-  },
-  {
-   "id": "0x5A0D1005",
-   "name": "Lysview 中文版 Shawn",
-   "version": "002",
-   "versionCode": 2,
-   "author": "Shawn (localization) / Zephyre195 (upstream)",
-   "summary": "Lysview 2.1.0 汉化版 by Shawn，只译QML界面，exe原样；全屏CarPlay+AA+仪表盘；上游2.1.0仅模拟器验证未实车；油价数据为英国、新闻/浏览器入口国内不可用，天气需车机联网；与CarPlay Full/Lysview CarPlay只能装一个；exe内提示仍为英文",
-   "url": "packages/0x5A0D1005-2.zip",
-   "ihu": [
-    "3.2"
-   ],
-   "size": 2138963,
-   "sha256": "1f6369017aabcbff3a6cb9a5d5a17dede59dd5e2316c412794b3a070a1aa337d"
-  },
-  {
-   "id": "0x5A0D1006",
-   "name": "CarPlay Full 中文版 Shawn",
-   "version": "001",
-   "versionCode": 1,
-   "author": "Shawn (localization) / nis057489 (upstream)",
-   "summary": "nis057489 CarPlay Full 0.6.11 汉化版",
-   "size": 538654,
-   "sha256": "990d1e7ee492356c69f7d12547937da9ff79693608a8a201fb53a1a05cbd4b04",
-   "url": "packages/0x5A0D1006-1.zip",
-   "ihu": [
-    "3.2"
-   ]
-  },
-  {
-   "id": "0x5A0D1007",
-   "name": "Weather 中文版 Shawn",
-   "version": "001",
-   "versionCode": 1,
-   "author": "Shawn (localization) / aaayd (upstream)",
-   "summary": "Weather 0.1.4 汉化版 by Shawn，只译QML界面，exe原样；需车机联网（热点/车载流量），数据Open-Meteo；搜城市打拼音（键盘无中文）；跟车定位取决于车机是否给位置，不给则手动选城市；磁贴与exe内提示仍为英文",
-   "size": 2475644,
-   "sha256": "cff45b1b2f71ef66ae502855615b7e948518da797580620e13750c39cd6fbd5f",
-   "url": "packages/0x5A0D1007-1.zip",
-   "ihu": [
-    "3.2"
-   ]
-  },
-  {
-   "id": "0x5A0D1008",
-   "name": "Files 中文版 Shawn",
-   "version": "001",
-   "versionCode": 1,
-   "author": "Shawn (localization) / AYastrebov (upstream)",
-   "summary": "Files 0.1.3-beta 汉化版 by Shawn，只译QML界面，exe原样；浏览车机文件夹与U盘，可整夹拷贝到U盘；上游 0.1.3-beta 未上车实测（仅模拟器/仿真验证），使用前请备份；拷贝整机文件可能含导航/通讯录等隐私数据，慎用；exe内提示仍为英文",
-   "size": 149787,
-   "sha256": "0c7ed3ee625697ff72c6fd36cb867578f7661f874f4b7f9fd30634ef8b33d6af",
-   "url": "packages/0x5A0D1008-1.zip",
-   "ihu": [
-    "3.2"
-   ]
-  },
-  {
-   "id": "0x5A0D1009",
-   "name": "Lichess 中文版 Shawn",
-   "version": "001",
-   "versionCode": 1,
-   "author": "Shawn (localization) / aaayd (upstream)",
-   "summary": "Lichess 1.0.0 汉化版 by Shawn，只译QML界面，exe原样；国际象棋客户端，需车机联网并登录Lichess账号（国内网络可用性自测），驻车使用；上游未上真机实测；exe内提示仍为英文",
-   "size": 579149,
-   "sha256": "7b62bcd8c2fd78f4257274d70365cf89725aea22471e0d73cfd9e436da25da37",
-   "url": "packages/0x5A0D1009-1.zip",
-   "ihu": [
-    "3.2"
-   ]
-  },
-  {
-   "id": "0x5A0D1010",
-   "name": "RemoteLogger 中文版 Shawn",
-   "version": "001",
-   "versionCode": 1,
-   "author": "Shawn (localization) / aaayd (upstream)",
-   "summary": "RemoteLogger 0.1.3 汉化版 by Shawn，只译QML界面，exe原样；开发者工具：将车机日志上传到你自己填写的服务器（需自建接收服务），填错地址等于日志外发，不懂勿装；exe内提示仍为英文",
-   "size": 352210,
-   "sha256": "1cbc0c8e23b50c04e4e592ec4be4d0418ed1d84aa3cb95f48bc0a4fabe703c66",
-   "url": "packages/0x5A0D1010-1.zip",
-   "ihu": [
-    "3.2"
-   ]
-  },
-  {
-   "id": "0x5A0D1011",
-   "name": "VPN 中文版 Shawn",
-   "version": "001",
-   "versionCode": 1,
-   "author": "Shawn (localization) / nis057489 (upstream)",
-   "summary": "VPN 0.1.1 汉化版 by Shawn，只译QML界面，exe原样；WireGuard客户端，非系统VPN：只有主动接入的Homebrew应用走隧道，CarPlay/原厂功能不走，不能翻墙不能加速；需自建WireGuard服务器与公网端点；上游未上车实测；exe内提示仍为英文",
-   "size": 334300,
-   "sha256": "3d5271f289b7540ffcd596eaf9b38cf6a30e437cfe8fe32dd5e0a040ef359c38",
-   "url": "packages/0x5A0D1011-1.zip",
-   "ihu": [
-    "3.2"
-   ]
-  },
-  {
-   "id": "0x5A0D1012",
-   "name": "Lysview CarPlay 中文版 Shawn",
-   "version": "001",
-   "versionCode": 1,
-   "author": "Shawn (localization) / Zephyre195 (upstream)",
-   "summary": "Lysview CarPlay 1.0.0 汉化版 by Shawn，只译QML界面，exe原样；极简全屏CarPlay，打开自动进入，无设置无仪表盘；上游未实车验证；与Lysview/CarPlay Full只能装一个，卸载后需重启车机；exe内提示仍为英文",
-   "url": "packages/0x5A0D1012-1.zip",
-   "ihu": [
-    "3.2"
-   ],
-   "size": 437547,
-   "sha256": "ed7a87f6914025d682a3f9f68702521d6549616b2bb8aed58622675377837031"
-  },
-  {
-   "id": "0x5A0D1015",
-   "name": "Doom 中文版 Shawn",
-   "version": "001",
-   "versionCode": 1,
-   "author": "Shawn (localization) / aaayd (upstream)",
-   "summary": "Doom 0.1.3 汉化版 by Shawn，只译外壳按键，exe与WAD原样；纯离线，驻车娱乐；游戏内仍为英文",
-   "url": "packages/0x5A0D1015-1.zip",
-   "ihu": [
-    "3.2"
-   ],
-   "size": 2069202,
-   "sha256": "81f278b012509537cf0c6e154deb6129ed39b1d09c10dcd4dfa4803e22685fba"
-  },
-  {
-   "id": "0x5A0D1017",
-   "name": "Stopwatch 中文版 Shawn",
-   "version": "001",
-   "versionCode": 1,
-   "author": "Shawn (localization) / AYastrebov (upstream)",
-   "summary": "Stopwatch 0.1.8-beta 汉化版 by Shawn，只译QML界面，exe原样；秒表带计圈，关磁贴继续计时；beta未上车实测；exe内提示仍为英文",
-   "url": "packages/0x5A0D1017-1.zip",
-   "ihu": [
-    "3.2"
-   ],
-   "size": 79785,
-   "sha256": "03b5e8e6a45599b7e45aa41b0c21167b6c0d43477ece7a2877d42d56382bcf01"
-  }
- ]
+  "format": 1,
+  "name": "Sensus Apps",
+  "apps": [
+    {
+      "id": "0x5A0D1002",
+      "name": "Sensus Music",
+      "version": "107",
+      "versionCode": 107,
+      "author": "Shawn",
+      "summary": "v107 minimal diagnostic (IVIExtension handshake + SpaMain shell, no service/network) - first-frame test",
+      "size": 65916,
+      "sha256": "b31af24314c0d7c63fc368ab28f4dcdc317109d7bb817afac75fd171702bfd6c",
+      "url": "packages/0x5A0D1002-107.zip",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "0x5A0D1003",
+      "name": "Android Auto+ 中文版 Shawn",
+      "version": "004",
+      "versionCode": 4,
+      "author": "Shawn (localization) / aaayd (upstream)",
+      "summary": "Android Auto+ 3.8.3 beta 汉化版 by Shawn，只译QML界面，exe原样；beta非正式版，正式版仍为3.6.0；首次使用需在设置里选竖屏分辨率、关仪表地图、关原厂AA自动启动；exe内提示仍为英文",
+      "url": "packages/0x5A0D1003-4.zip",
+      "ihu": [
+        "3.2"
+      ],
+      "size": 1971573,
+      "sha256": "c4ea9367108dfdefcf3d02ac4c7b9977ba8bcba9096d20333dd5ecd71b37f83a"
+    },
+    {
+      "id": "0x5A0D1004",
+      "name": "Supernova 中文版 Shawn",
+      "version": "002",
+      "versionCode": 2,
+      "author": "Shawn (localization) / sakramentas (upstream)",
+      "summary": "Supernova 0.7.4 汉化版 by Shawn，车机浏览器，网站可变独立应用；需车机联网，海外站点可达性取决于车机网络，不支持Netflix/YouTube/DRM；实验版，驻车使用；exe内提示仍为英文",
+      "url": "packages/0x5A0D1004-2.zip",
+      "ihu": [
+        "3.2"
+      ],
+      "size": 6311005,
+      "sha256": "6afe28e49b205010076529a44501a993199a1b0af8a750b03fdc4aa4d5acd171"
+    },
+    {
+      "id": "0x5A0D1005",
+      "name": "Lysview 中文版 Shawn",
+      "version": "002",
+      "versionCode": 2,
+      "author": "Shawn (localization) / Zephyre195 (upstream)",
+      "summary": "Lysview 2.1.0 汉化版 by Shawn，只译QML界面，exe原样；全屏CarPlay+AA+仪表盘；上游2.1.0仅模拟器验证未实车；油价数据为英国、新闻/浏览器入口国内不可用，天气需车机联网；与CarPlay Full/Lysview CarPlay只能装一个；exe内提示仍为英文",
+      "url": "packages/0x5A0D1005-2.zip",
+      "ihu": [
+        "3.2"
+      ],
+      "size": 2138963,
+      "sha256": "1f6369017aabcbff3a6cb9a5d5a17dede59dd5e2316c412794b3a070a1aa337d"
+    },
+    {
+      "id": "0x5A0D1006",
+      "name": "CarPlay Full 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / nis057489 (upstream)",
+      "summary": "nis057489 CarPlay Full 0.6.11 汉化版",
+      "size": 538654,
+      "sha256": "990d1e7ee492356c69f7d12547937da9ff79693608a8a201fb53a1a05cbd4b04",
+      "url": "packages/0x5A0D1006-1.zip",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "0x5A0D1007",
+      "name": "Weather 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / aaayd (upstream)",
+      "summary": "Weather 0.1.4 汉化版 by Shawn，只译QML界面，exe原样；需车机联网（热点/车载流量），数据Open-Meteo；搜城市打拼音（键盘无中文）；跟车定位取决于车机是否给位置，不给则手动选城市；磁贴与exe内提示仍为英文",
+      "size": 2475644,
+      "sha256": "cff45b1b2f71ef66ae502855615b7e948518da797580620e13750c39cd6fbd5f",
+      "url": "packages/0x5A0D1007-1.zip",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "0x5A0D1008",
+      "name": "Files 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / AYastrebov (upstream)",
+      "summary": "Files 0.1.3-beta 汉化版 by Shawn，只译QML界面，exe原样；浏览车机文件夹与U盘，可整夹拷贝到U盘；上游 0.1.3-beta 未上车实测（仅模拟器/仿真验证），使用前请备份；拷贝整机文件可能含导航/通讯录等隐私数据，慎用；exe内提示仍为英文",
+      "size": 149787,
+      "sha256": "0c7ed3ee625697ff72c6fd36cb867578f7661f874f4b7f9fd30634ef8b33d6af",
+      "url": "packages/0x5A0D1008-1.zip",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "0x5A0D1009",
+      "name": "Lichess 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / aaayd (upstream)",
+      "summary": "Lichess 1.0.0 汉化版 by Shawn，只译QML界面，exe原样；国际象棋客户端，需车机联网并登录Lichess账号（国内网络可用性自测），驻车使用；上游未上真机实测；exe内提示仍为英文",
+      "size": 579149,
+      "sha256": "7b62bcd8c2fd78f4257274d70365cf89725aea22471e0d73cfd9e436da25da37",
+      "url": "packages/0x5A0D1009-1.zip",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "0x5A0D1010",
+      "name": "RemoteLogger 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / aaayd (upstream)",
+      "summary": "RemoteLogger 0.1.3 汉化版 by Shawn，只译QML界面，exe原样；开发者工具：将车机日志上传到你自己填写的服务器（需自建接收服务），填错地址等于日志外发，不懂勿装；exe内提示仍为英文",
+      "size": 352210,
+      "sha256": "1cbc0c8e23b50c04e4e592ec4be4d0418ed1d84aa3cb95f48bc0a4fabe703c66",
+      "url": "packages/0x5A0D1010-1.zip",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "0x5A0D1011",
+      "name": "VPN 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / nis057489 (upstream)",
+      "summary": "VPN 0.1.1 汉化版 by Shawn，只译QML界面，exe原样；WireGuard客户端，非系统VPN：只有主动接入的Homebrew应用走隧道，CarPlay/原厂功能不走，不能翻墙不能加速；需自建WireGuard服务器与公网端点；上游未上车实测；exe内提示仍为英文",
+      "size": 334300,
+      "sha256": "3d5271f289b7540ffcd596eaf9b38cf6a30e437cfe8fe32dd5e0a040ef359c38",
+      "url": "packages/0x5A0D1011-1.zip",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "0x5A0D1012",
+      "name": "Lysview CarPlay 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / Zephyre195 (upstream)",
+      "summary": "Lysview CarPlay 1.0.0 汉化版 by Shawn，只译QML界面，exe原样；极简全屏CarPlay，打开自动进入，无设置无仪表盘；上游未实车验证；与Lysview/CarPlay Full只能装一个，卸载后需重启车机；exe内提示仍为英文",
+      "url": "packages/0x5A0D1012-1.zip",
+      "ihu": [
+        "3.2"
+      ],
+      "size": 437547,
+      "sha256": "ed7a87f6914025d682a3f9f68702521d6549616b2bb8aed58622675377837031"
+    },
+    {
+      "id": "0x5A0D1015",
+      "name": "Doom 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / aaayd (upstream)",
+      "summary": "Doom 0.1.3 汉化版 by Shawn，只译外壳按键，exe与WAD原样；纯离线，驻车娱乐；游戏内仍为英文",
+      "url": "packages/0x5A0D1015-1.zip",
+      "ihu": [
+        "3.2"
+      ],
+      "size": 2069202,
+      "sha256": "81f278b012509537cf0c6e154deb6129ed39b1d09c10dcd4dfa4803e22685fba"
+    },
+    {
+      "id": "0x5A0D1017",
+      "name": "Stopwatch 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / AYastrebov (upstream)",
+      "summary": "Stopwatch 0.1.8-beta 汉化版 by Shawn，只译QML界面，exe原样；秒表带计圈，关磁贴继续计时；beta未上车实测；exe内提示仍为英文",
+      "url": "packages/0x5A0D1017-1.zip",
+      "ihu": [
+        "3.2"
+      ],
+      "size": 79785,
+      "sha256": "03b5e8e6a45599b7e45aa41b0c21167b6c0d43477ece7a2877d42d56382bcf01"
+    },
+    {
+      "id": "0x5A0D1013",
+      "name": "Dash Text 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / zdmano (upstream)",
+      "summary": "Dash Text 2.1.0 汉化版 by Shawn，只译QML界面，exe原样；仪表盘四行自定义文字+车辆诊断；稳定显示需抢占音源，与CarPlay/音乐冲突；键盘无法输入中文；诊断导出含车辆标识信息，日志上报地址勿填错；exe内提示仍为英文",
+      "url": "packages/0x5A0D1013-1.zip",
+      "ihu": [
+        "3.2"
+      ],
+      "size": 346126,
+      "sha256": "0a3bbdffe2627efb66761160a590e3f7b40cf9c4e40b3719264124f7c3684bf8"
+    },
+    {
+      "id": "0x5A0D1014",
+      "name": "Plex 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / aaayd (upstream)",
+      "summary": "Plex 1.0.1 汉化版 by Shawn，只译QML界面，exe原样；非官方Plex客户端，需自建Plex服务器并登录plex.tv（国内网络可用性自测），耗车机流量；驻车使用，行车勿看视频；exe内提示仍为英文",
+      "url": "packages/0x5A0D1014-1.zip",
+      "ihu": [
+        "3.2"
+      ],
+      "size": 915160,
+      "sha256": "e30887cb37a881efe8c606edc81185f54d825ad9ba8f4b46abde22733bff7cc4"
+    },
+    {
+      "id": "0x5A0D1016",
+      "name": "Fuel 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / nis057489 (upstream)",
+      "summary": "Fuel 0.1.4 汉化版 by Shawn，只译QML界面，exe原样；周边油价/充电桩查询，数据源为欧洲国家、无中国油价数据，国内基本用不了，汉化仅供完整收录；需车机联网；exe内提示仍为英文",
+      "url": "packages/0x5A0D1016-1.zip",
+      "ihu": [
+        "3.2"
+      ],
+      "size": 2150332,
+      "sha256": "6d7a05080a78200e9265360fb601424dc6f656c4913e7f818c025a9d23738c00"
+    },
+    {
+      "id": "0x5A0D1018",
+      "name": "SensNES 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / pengee (upstream)",
+      "summary": "SensNES 0.2.0 汉化版 by Shawn，FC红白机模拟器，只译QML界面，exe原样；游戏ROM需自备放U盘（.nes），包内不含游戏，存档在车机，支持手机PadLink当手柄；纯离线，驻车使用，行车勿玩；上游文档明说IHU 3.2车内实测；exe内提示仍为英文",
+      "url": "packages/0x5A0D1018-1.zip",
+      "ihu": [
+        "3.0",
+        "3.2"
+      ],
+      "size": 770798,
+      "sha256": "36a35ff7f62f1f49681635f5c55464c55393005ab9f20c7d84f44318cdfc688c"
+    },
+    {
+      "id": "0x5A0D1019",
+      "name": "SenSNES9x 中文版 Shawn",
+      "version": "001",
+      "versionCode": 1,
+      "author": "Shawn (localization) / pengee (upstream)",
+      "summary": "SenSNES9x 0.1.0 汉化版 by Shawn，SFC超级任天堂模拟器，只译QML界面，exe原样；游戏ROM需自备放U盘（.sfc/.smc），包内不含游戏，SRAM存档；纯离线，驻车使用，行车勿玩；上游文档明说IHU 3.2车内实测；Snes9x许可证，免费非商业分发；exe内提示仍为英文",
+      "url": "packages/0x5A0D1019-1.zip",
+      "ihu": [
+        "3.0",
+        "3.1",
+        "3.2"
+      ],
+      "size": 1171428,
+      "sha256": "46305d8ba090e3ef83fbf9ab660108fa68f0aa7134163bc84a1d53285fafb6ab"
+    }
+  ]
 }
